@@ -46,7 +46,7 @@
 |Проект |Стек |
 |-------|-----|
 |[Анализ данных маркетплейса](https://github.com/lntvlntv/marketplace)|Python, Pandas, Seaborn, Matplotlib, Numpy|
-|[Дашборд "Анализ удовлетворенности покупателей"](https://datalens.ru/ki7l1han77a04-analiz-udovletvorennosti-pokupateley)|DataLens|
+|[Дашборд "Анализ удовлетворенности покупателей"](https://datalens.ru/ki7l1han77a04?state=91e4fa86159)|DataLens|
 
 
 
