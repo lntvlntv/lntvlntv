@@ -39,7 +39,14 @@
 <li>Метрики: LTV, CR, CTR, ARPU, ARPPU, Retention, Churn rate
 <li>Статистика: корреляция и регрессия, дисперсионный анализ, t-тест, Bootstrap
 </ul>
+<hr>
 
+### 📐 Проекты:
+
+|Проект |Стек |
+|-------|-----|
+|[Анализ данных маркетплейса](https://github.com/lntvlntv/marketplace)|Python, Pandas, Seaborn, Matplotlib, Numpy|
+|[Дашборд "Анализ удовлетворенности покупателей"](https://datalens.ru/ki7l1han77a04-analiz-udovletvorennosti-pokupateley)|DataLens|
 
 
 
